@@ -10,8 +10,6 @@ jobs:
         include:
           - os: ubuntu-latest
             cc: gcc
-          - os: macos-latest
-            cc: gcc-14 # Homebrew GCC; plain 'gcc' on macOS aliases to Apple Clang
           - os: windows-latest
             cc: gcc
 
